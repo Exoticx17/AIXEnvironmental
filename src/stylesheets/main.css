@@ -1,0 +1,171 @@
+.mNavbar {
+    display: flex;
+}
+
+.mHeader {
+    color: black;
+    margin-left: 75px;
+    font-size: 23px;
+}
+
+.mContrib{
+    margin-left: auto;
+    font-size: 23px;
+    color: rgb(59, 59, 59);
+}
+
+.mUser {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: 25px;
+}
+
+.mDoc {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-right: 75px;
+}
+
+.mHeader:hover, .mUser:hover, .mDoc:hover, .mContrib:hover {
+    cursor: pointer;
+    opacity: .7;
+}
+
+.mPredHead {
+    display: flex;
+    justify-self: center;
+    font-size: 28px;
+    color: rgb(59, 59, 59);
+    margin-top: 175px;
+}
+
+.mInps {
+    display: flex;
+    justify-self: center;
+    margin-top: 25px;
+}
+
+.mFirstInps, .mSecondInps, .mThirdInps, .mFourthInps {
+    display: flex;
+    flex-direction: column;
+    margin: 15px 55px 15px 55px;
+}
+
+.mSubmitBtn {
+    display: inline-block;
+}
+
+.mInput1Box, .mInput2Box, .mInput3Box, .mInput4Box, .mInput5Box, .mInput6Box, .mInput7Box, .mInput8Box, .mInput9Box, .mInput10Box, .mInput11Box, .mInput12Box, .mInput13Box {
+    width: 285px;
+    height: 30px;
+    border: 1px solid rgb(59, 59, 59);
+    border-radius: 5px;
+    margin-bottom: 15px;
+    color: rgb(59, 59, 59);
+    font-size: 15px;
+    padding-left: 8px;
+}
+
+.mTextArea {
+    max-width: 293px;
+    min-width: 293px;
+    min-height: 80px;
+    max-height: 80px;
+    border: 1px solid rgb(59, 59, 59);
+    border-radius: 5px;
+    color: rgb(59, 59, 59);
+    font-size: 15px;
+}
+
+.mFourthInps {
+    margin-top: 40px;
+}
+
+.mSubmitBtn {
+    display: flex;
+    justify-self: center;
+    margin-top: 10px;
+    width: 175px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(0, 105, 131);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    justify-content: center; 
+    align-items: center;
+}
+
+.mSubmitBtn:hover {
+    cursor: pointer;
+    opacity: .8;
+}
+
+.projectPredHeader {
+    font-size: 28px;
+    color: rgb(59, 59, 59);
+    margin-top: 375px;
+    display: flex;
+    justify-content: center;
+}
+
+.sphereCharts {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.severityCharts {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: -450px;
+}
+
+.left1Column {
+    width:25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right1Column {
+    width:75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.left2Column {
+    width:75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right2Column {
+    width:25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contributionsTitle, .severityTitle {
+    font-size: 22px;
+    color: rgb(59, 59, 59);
+    margin-bottom: 5px;
+}
+
+.severityFieldHead, .primaryFieldHead {
+    font-size: 22px;
+    color: rgb(59, 59, 59);
+    font-weight: bold;
+}
